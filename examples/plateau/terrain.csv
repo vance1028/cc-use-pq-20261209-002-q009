@@ -1,0 +1,11 @@
+x,y,surface,kx,ky
+0,0,active,1,2
+1,0,active,1,2
+2,0,masked,,
+3,0,active,2,1
+4,0,active,2,1
+0,1,active,1,2
+1,1,active,1,2
+2,1,masked,,
+3,1,active,2,1
+4,1,active,2,1

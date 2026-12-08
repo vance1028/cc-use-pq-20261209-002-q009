@@ -1,0 +1,5 @@
+id,x,y,role,value,weight
+left-check,1,1,check,2,
+left-fit,0,1,fit,2,1
+right-check,4,1,check,7,
+right-fit,3,0,fit,7,1

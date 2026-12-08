@@ -1,0 +1,13 @@
+key,value
+format,1
+name,plateau
+width,5
+height,2
+hx,2
+hy,1
+iterations,500
+relative,1e-10
+absolute,1e-10
+min_checks,1
+max_rmse,0.25
+max_error,0.5
